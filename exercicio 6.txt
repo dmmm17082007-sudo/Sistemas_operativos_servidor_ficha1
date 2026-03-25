@@ -1,0 +1,10 @@
+#!/bin/bash
+
+read -p "Digite o ficheiro: " file
+
+if [ -f "$file" ]; then
+    linhas=$(wc -l < "$file")
+    echo "O ficheiro tem $linhas linhas."
+else
+    echo "O ficheiro não existe."
+fi

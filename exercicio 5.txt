@@ -1,0 +1,10 @@
+#!/bin/bash
+
+read -p "Digite o primeiro ficheiro: " f1
+read -p "Digite o segundo ficheiro: " f2
+read -p "Nome do ficheiro de saída: " out
+
+cat "$f1" "$f2" > "$out"
+
+echo "Ficheiros concatenados em: $out"
+

@@ -1,0 +1,13 @@
+
+#!/bin/bash
+
+read -p "Digite um número: " n
+
+if (( n % 2 == 0 )); then
+    echo "O número é PAR."
+else
+    echo "O número é ÍMPAR."
+fi
+
+
+

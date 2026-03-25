@@ -1,0 +1,10 @@
+#!/bin/bash
+
+read -p "Digite o caminho do ficheiro: " file
+
+if [ -f "$file" ]; then
+    echo "O ficheiro existe."
+else
+    echo "O ficheiro NÃO existe."
+fi
+

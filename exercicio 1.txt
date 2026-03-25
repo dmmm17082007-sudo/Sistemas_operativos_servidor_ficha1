@@ -1,0 +1,9 @@
+#!/bin/bash
+
+read -p "Digite o primeiro número: " a
+read -p "Digite o segundo número: " b
+
+soma=$((a + b))
+
+echo "A soma é: $soma"
+
